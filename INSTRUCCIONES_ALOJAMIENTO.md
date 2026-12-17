@@ -1,3 +1,1 @@
-# Publicación web / Web deployment
-Una vez revisados los textos y completadas las fechas y declaraciones reales, publicar los HTML en un alojamiento HTTPS público (por ejemplo GitHub Pages). Comprobar acceso sin iniciar sesión desde móvil y escritorio. Copiar la URL real de Privacidad.html a Play Console y enlazarla desde la app; declarar la URL del sitio del desarrollador. Obtener la línea exacta de app-ads.txt desde AdMob y publicar como /app-ads.txt en la raíz del dominio que AdMob rastrea; comprobar la respuesta HTTP y verificación en consola. No publicar la plantilla pendiente como si fuera válida. El alojamiento no se ha creado.
-EN: Publish reviewed pages over public HTTPS, verify links and publish the exact AdMob-provided app-ads.txt at the required domain root.
+
